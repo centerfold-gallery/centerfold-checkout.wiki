@@ -1,0 +1,1 @@
+1. `npm install` will clean up a bunch of stuff but it will also break this repo. Don't do it.
